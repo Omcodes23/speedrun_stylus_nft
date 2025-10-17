@@ -3,7 +3,7 @@ import { performance } from "perf_hooks";
 
 const STYLUS_CONTRACT_ADDRESS = "0xa6e41ffd769491a42a6e5ce453259b93983a22ef";
 const RPC_URL = "http://localhost:8547"; // typical for Nitro devnet
-const PRIVATE_KEY = "0xb6b15c8cb491557369f3c7d2c287b053eb229daa9c22138887752191c9520659";
+const PRIVATE_KEY = "0xbe46894bc4bd2255f8973fa1288de3f5963bcd7ce0a8eeee61beadd90f9a390d";
 
 const provider = new ethers.JsonRpcProvider(RPC_URL);
 const signer = new ethers.Wallet(PRIVATE_KEY, provider);
